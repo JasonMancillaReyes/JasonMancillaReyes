@@ -45,9 +45,10 @@ Me gusta transformar necesidades reales en software útil, seguro y fácil de ma
 
 Programación orientada a objetos, arquitectura de software, análisis de datos y trabajo por proyectos.
 
-### Formación
+### Formación y certificaciones
 
-Ingeniería en Informática, mención Desarrollo de Software, Duoc UC (en curso).
+- **Ingeniería en Informática**, mención Desarrollo de Software — Duoc UC (en curso).
+- **Certificación en Desarrollador Fullstack** — Duoc UC (diciembre de 2026).
 
 ### Proyectos
 
